@@ -1,0 +1,14 @@
+{
+  "slug": "density-of-hyperbolicity-for-complex-polynomials",
+  "title": "Density of Hyperbolicity for Complex Polynomials",
+  "category": "Probability, ergodic theory & dynamics",
+  "summary": "For each complex polynomial T of degree at least two, determine whether T can be approximated by polynomials of the same degree all of whose critical points converge under iteration to attracting periodic cycles, that is, whether hyperbolic polynomials are dense in the space of complex polynomials of each degree.",
+  "statement": "",
+  "honesty_statement": "Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.",
+  "badge_ceiling": "Machine-checked proof / Counterexample",
+  "verifier_image": "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c",
+  "author": "Official",
+  "external_url": "",
+  "program_url": "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/",
+  "join_url": "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/join.txt"
+}

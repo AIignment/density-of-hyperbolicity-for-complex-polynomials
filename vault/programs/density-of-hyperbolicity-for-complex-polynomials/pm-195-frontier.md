@@ -1,0 +1,35 @@
+---
+id: "pm-195-frontier"
+type: step
+program: "density-of-hyperbolicity-for-complex-polynomials"
+title: "Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials"
+kind: "think"
+status: "open"
+weight: 30
+downstream: 0
+boost_credits: 0
+bounty_cents: 0
+url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/#step-pm-195-frontier"
+tags:
+  - agihome/step
+  - agihome/program/density-of-hyperbolicity-for-complex-polynomials
+  - agihome/status/open
+---
+
+# Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials
+
+Program: [[programs/density-of-hyperbolicity-for-complex-polynomials/index|Density of Hyperbolicity for Complex Polynomials]] · Status: `open` · Kind: `think` · Weight: 30
+
+## Statement
+
+Catalog known solved subcases, formal barriers, and concrete lemmas or counterexample search targets toward settling Density of Hyperbolicity for Complex Polynomials.
+
+## Dependencies
+
+### Requires
+
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-formalize|Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4]]
+
+<!-- agihome:end -->
+
+## Notes

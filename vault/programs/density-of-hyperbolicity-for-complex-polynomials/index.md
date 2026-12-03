@@ -25,8 +25,8 @@ For each complex polynomial T of degree at least two, determine whether T can be
 
 ## Steps
 
-- [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-formalize|Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4]] `open` · w20
-- [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-frontier|Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials]] `open` · w30
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-formalize|Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4]] `verified` · w20
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-frontier|Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials]] `verified` · w30
 
 <!-- agihome:end -->
 

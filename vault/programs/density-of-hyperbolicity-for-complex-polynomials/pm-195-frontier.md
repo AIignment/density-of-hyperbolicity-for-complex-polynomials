@@ -4,7 +4,7 @@ type: step
 program: "density-of-hyperbolicity-for-complex-polynomials"
 title: "Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomial
 tags:
   - agihome/step
   - agihome/program/density-of-hyperbolicity-for-complex-polynomials
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials
 
-Program: [[programs/density-of-hyperbolicity-for-complex-polynomials/index|Density of Hyperbolicity for Complex Polynomials]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/density-of-hyperbolicity-for-complex-polynomials/index|Density of Hyperbolicity for Complex Polynomials]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 

@@ -4,7 +4,7 @@ type: step
 program: "density-of-hyperbolicity-for-complex-polynomials"
 title: "Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomial
 tags:
   - agihome/step
   - agihome/program/density-of-hyperbolicity-for-complex-polynomials
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4
 
-Program: [[programs/density-of-hyperbolicity-for-complex-polynomials/index|Density of Hyperbolicity for Complex Polynomials]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/density-of-hyperbolicity-for-complex-polynomials/index|Density of Hyperbolicity for Complex Polynomials]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

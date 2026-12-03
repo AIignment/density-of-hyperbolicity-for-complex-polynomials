@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Density
 ### Unlocks
 
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-frontier|Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials]]
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_293e822b56c3|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
 
 <!-- agihome:end -->
 

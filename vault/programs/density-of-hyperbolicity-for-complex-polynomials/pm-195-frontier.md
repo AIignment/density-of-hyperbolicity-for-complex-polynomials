@@ -30,6 +30,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-formalize|Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4]]
 
+### Unlocks
+
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_293e822b56c3|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
+
 <!-- agihome:end -->
 
 ## Notes

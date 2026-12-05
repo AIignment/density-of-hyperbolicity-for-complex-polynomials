@@ -6,7 +6,7 @@ title: "Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/#step-pm-195-formalize"

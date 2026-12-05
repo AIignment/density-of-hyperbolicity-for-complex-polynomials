@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Density of Hyperbolicity fo
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 1
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/#step-pm-195-frontier"

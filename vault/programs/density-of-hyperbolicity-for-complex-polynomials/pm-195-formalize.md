@@ -6,7 +6,7 @@ title: "Formalize Density of Hyperbolicity for Complex Polynomials in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 2
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/#step-pm-195-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Density
 
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/pm-195-frontier|Map barriers, subcases & attack frontier for Density of Hyperbolicity for Complex Polynomials]]
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_293e822b56c3|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_69c636ba2d56|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Density of Hyperbolicity fo
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/#step-pm-195-frontier"
@@ -33,6 +33,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Unlocks
 
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_293e822b56c3|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_69c636ba2d56|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
 
 <!-- agihome:end -->
 

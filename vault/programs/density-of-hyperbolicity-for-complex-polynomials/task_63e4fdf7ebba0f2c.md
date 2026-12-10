@@ -6,7 +6,7 @@ title: "Prove stability of a polynomial trapping certificate with repeated criti
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/density-of-hyperbolicity-for-complex-polynomials/#step-task_63e4fdf7ebba0f2c"
@@ -29,6 +29,10 @@ Given strict inclusion and derivative bounds for finitely many specified return-
 ### Requires
 
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_69c636ba2d56|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
+
+### Unlocks
+
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_11c4a67472c4|Push the frontier: Density of Hyperbolicity for Complex Polynomials]]
 
 <!-- agihome:end -->
 

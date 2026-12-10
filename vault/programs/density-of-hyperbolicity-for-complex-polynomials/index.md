@@ -30,6 +30,10 @@ For each complex polynomial T of degree at least two, determine whether T can be
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_293e822b56c3|Push the frontier: Density of Hyperbolicity for Complex Polynomials]] `verified` · w60
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_69c636ba2d56|Push the frontier: Density of Hyperbolicity for Complex Polynomials]] `verified` · w60
 - [[programs/density-of-hyperbolicity-for-complex-polynomials/task_63e4fdf7ebba0f2c|Prove stability of a polynomial trapping certificate with repeated critical points]] `verified` · w10
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/frt_11c4a67472c4|Push the frontier: Density of Hyperbolicity for Complex Polynomials]] `verified` · w60
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/task_e8b9efb574fcc3df|Prove every critical-period parameter is a simple root]] `verified` · w10
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/task_880a0731b2c37760|Interpret prime-power-degree period polynomials as finite-field traces]] `verified` · w10
+- [[programs/density-of-hyperbolicity-for-complex-polynomials/task_7158af4f5c6f8bb8|Factor the prime-period polynomial over the Frobenius field]] `verified` · w10
 
 <!-- agihome:end -->
 
